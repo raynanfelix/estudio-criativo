@@ -1,0 +1,16 @@
+# Perfil UGC de resposta direta
+
+Use por padrão para anúncios com vídeo-base. Se houver instrução diferente do usuário, respeite-a. Conteúdo de conversa e VSL longa podem ter outra cadência. O kit Remotion externo é opcional e não acompanha esta distribuição. Sem ele, use o caminho portátil do item 6 e aplique o planejamento dos itens 2 a 5. O montador FFmpeg sozinho não implementa o acabamento do kit.
+
+1. Em uma cópia de trabalho do estúdio existente, confira remotion/src/kit, public, ferramentas e dependências. Se existir remotion-best-practices, leia as orientações para novas composições. Não rode scripts de terceiros sem revisão. Se o kit estiver disponível, crie uma pasta própria baseada em src/insulina, com dados.ts, motions.tsx, composição e palavras.json. Registre em Root.tsx da cópia. Não edite o modelo original. Defina em public/<projeto> avatar.mp4, takes, stickers e sfx.wav. 
+2. Faça contato visual e transcrição por palavra. Remapeie depois dos cortes e exporte no formato de Palavra {palavra,inicio,fim}. Em dados.ts corrija nomes e números em GRAFIA. Defina TEMA e ENQUADRES com posições de rosto observadas. Não remova marcas de propriedade. 
+3. Salve plano.json com duracao em segundos e cenas no padrão do kit. Exemplo mínimo de ritmo:
+~~~~json
+{"duracao":6,"cenas":[{"de":0,"ate":1.6,"tipo":"avatar","enquadre":"fechado","chave":["preço"]},{"de":1.6,"ate":3.8,"tipo":"take","take":{"arquivo":"caixa.mp4","inicio":0,"zoom":1.06}},{"de":3.8,"ate":6,"tipo":"motion","motion":"CustoPorUnidade"}]}
+~~~~
+Somente no perfil rápido de anúncios, valide com python scripts/ugc.py plano.json. No perfil rápido de anúncios, nenhuma cena acima de 2,5 s e nenhum par de avatar seguido. Alterne sempre com propósito. Um substantivo concreto pede take, uma relação abstrata pede motion, uma objeção humana pede volta à câmera. Os intervalos cobrem todo o áudio editado.
+4. Reúna takes licenciados e produza figuras novas. Use uma cartela 3×2 para seis objetos se precisar. Separe e confira bordas. Aplique apenas as técnicas do estilo escolhido. Se a edição for discreta, use os próprios enquadramentos e destaques de fala. As cenas em motion podem ser renders externos integrados com timing e transparência. Evite legenda duplicada usando semLegenda. Para take com legenda aplique contraste local. Escolha palavra-chave, momento de entrada e posição pela área livre de cada plano.
+5. SFX sincronizado aos cortes relevantes, variado, por volta de 0,2 no kit, com alguns cortes secos. No retorno ao rosto não use efeito. Controle a música em função da voz. Não misture duas vezes a voz ou os efeitos do render. Rode npx tsc --noEmit no projeto preparado, depois npx remotion render src/index.ts ID preview.mp4 --scale=0.4 --crf=28. Confira contato de cada cena e ouça cortes. Render final com --crf=17. Faça master de áudio separado com vídeo copiado, alvo -14 LUFS, pico real até -1,5 dBTP. Entregue também cópia compacta em duas passagens se maior que 30 MB.
+6. Sem o kit, use scripts/montar.py para o corte base, componha separadamente os enquadramentos, o lettering por palavra e as animações necessárias. Não chame a prévia FFmpeg de edição completa. Indique o que não foi possível executar. Não execute síntese paga sem autorização nem repita falhas automaticamente.
+
+Para cobertura de fala e sons locais, consulte [montagem por fala](fala.md).

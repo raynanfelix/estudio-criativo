@@ -1,0 +1,14 @@
+.env*
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.zip
+node_modules/
+skills/estudio-criativo/meus estilos/*
+!skills/estudio-criativo/meus estilos/indice.md
+skills/estudio-criativo/exemplos/*
+!skills/estudio-criativo/exemplos/indice.md

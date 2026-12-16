@@ -1,0 +1,4 @@
+interface:
+  display_name: "Estúdio Criativo"
+  short_description: "Edit UGC, motion graphics and video sales letters"
+  default_prompt: "Use $estudio-criativo to show me editing styles and adapt my footage into a short video."
