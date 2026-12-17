@@ -1,5 +1,7 @@
 # Revisão antes do envio
 
+Em todos os modos, rode [a inspeção técnica](ferramentas.md) quando houver arquivo e ferramentas compatíveis. Compare com o storyboard e os pontos de continuidade. A inspeção não substitui assistir e ouvir. Separe falhas corrigidas, alertas intencionais e pendências.
+
 Revise o MP4 exportado, além do projeto. Trabalhe por risco. Para peça curta, assista inteira em tamanho de celular e ouça com e sem imagem. Para peça longa, percorra os capítulos e confira todas as junções, provas, números, alterações de layout, trechos de silêncio e CTA. Se não puder reproduzir, declare exatamente quais checagens realizou.
 
 ## Enquadramento e tela dividida

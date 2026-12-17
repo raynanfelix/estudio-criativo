@@ -1,17 +1,23 @@
 ---
 name: estudio-criativo
-description: Create and edit social videos, UGC ads, motion graphics and video sales letters (VSLs). Use to develop scripts, restyle a reference as an original video, or cut recorded footage with synchronized captions and sound. Crie e edite vídeos, anúncios, Reels e VSLs.
+description: Crie ou edite Reels, anúncios UGC/GC, motion design e VSL nos modos Fast, Studio e Cinema. Planeje storyboards, direção de câmera, áudio e revisão de vídeo. Use para remodelar um vídeo de referência em uma peça original sobre o mesmo tema ou outro, montar um roteiro a partir de uma oferta ou editar gravações com legendas e áudio sincronizados.
 ---
 
-# Estúdio Criativo
-
-Follow the user’s language in conversation. Use the requested audience language for the output.
+# Estúdio Criativo · 2.0
 
 Entregue o resultado pedido. Para vídeo, produza o arquivo reproduzível, não pare no roteiro. Para estudo, roteiro ou mapa, não consuma voz nem renderize à toa. Trabalhe no idioma do público. Se pedirem orientação, apresente os exemplos do final.
 
 ## Entrada obrigatória
 
 Quando houver produção de voz, descubra os MCPs disponíveis e verifique a conexão da ElevenLabs antes de decidir a rota. Para um plano sem mídia use segundos estimados e respeite o escopo solicitado. Não invoque geração quando dispensada. Para novos vídeos e sequências gráficas de qualquer modo leia [encenação e montagem](references/cenas.md) e [movimento e som](references/3d.md). Na produção de vídeo entregue o roteiro de montagem com batidas, procedência dos recursos e quadros quando houver taxa de frames definida. Não aceite como master uma sequência de cartões ou zooms automáticos.
+
+## Produção 2.0
+
+Para criar ou reeditar vídeo, leia [modos e pré-produção](references/modos.md). Modo controla esforço e acabamento. Estilo define linguagem. Formato define entrega. Por exemplo, uma VSL pode ser Fast e um UGC pode ser Cinema. Respeite uma solicitação de apenas roteiro, plano, análise ou prévia.
+
+Ofereça no mesmo briefing opcional do estilo: “Fast para testar com economia, Studio para edição completa ou Cinema para direção detalhada? Posso escolher pelo objetivo.” Se já houver escolha, use-a. Sem indicação, prefira Studio para produção completa, Fast para teste econômico e Cinema para pedido de produção cinematográfica. Informe a escolha sem bloquear. Não aumente custos ou use serviços pagos pela escolha do modo.
+
+Consulte [memória e continuidade](references/continuidade.md) ao lidar com marca, personagens, revisões ou preferências. Em todo projeto de vídeo, trate a retenção como hipótese a verificar e aplique [direção e som](references/realizacao.md) aos planos relevantes. Use [ferramentas de prévia e controle](references/ferramentas.md) quando montar storyboard e revisar a exportação.
 
 ## Seleção e briefing rápido
 
@@ -51,7 +57,7 @@ No [catálogo](references/estilos.md), busque o cabeçalho do ID escolhido. Trad
 
 Identifique o público, sua familiaridade com o assunto e o contexto de uso a partir da fala, oferta e canal. Registre como isso muda ritmo, tamanho de letra e tom. Se o público for incerto e mudar a decisão, pergunte. Não deduza gostos pela aparência de quem apresenta.
 
-Para UGC, GC, Instagram gravado e VSL, aplique [montagem por fala e efeitos](references/fala.md) ao planejar e revisar. Para os estilos conhecidos, use a ficha do [catálogo](references/estilos.md) sem reabrir vídeos. Recorra ao original apenas para análise solicitada, referência nova ou dúvida específica de execução. Não alegue ter visto arquivos ausentes.
+Para UGC, GC, Instagram, VSL e motion em todos os modos, faça o primeiro corte antes dos gráficos e aplique [montagem por fala e efeitos](references/fala.md) ao planejar e revisar. Para os estilos conhecidos, use a ficha do [catálogo](references/estilos.md) sem reabrir vídeos. Recorra ao original apenas para análise solicitada, referência nova ou dúvida específica de execução. Não alegue ter visto arquivos ausentes.
 
 Para motion, UGC/GC, VSL e orgânico, desenhe a sequência antes de animar. Cada virada de ideia deve trazer uma mudança visível de ação, contexto ou ponto de vista. Trocar o texto, aproximar a câmera ou recolorir o mesmo objeto não basta. Mantenha planos longos quando a prova, a fala ou o pedido exigir. O acabamento independe da técnica. Escolha direção comercial, editorial, lúdica, documental ou outra adequada e justifique a escolha em uma frase no roteiro. 3D é opcional, salvo pedido explícito.
 
@@ -61,8 +67,8 @@ Produza os recursos complementares permitidos pelo briefing. Gere imagens origin
 
 **Remodelagem por referência.** Para pedidos como “recrie em motion de outra maneira”, siga [remodelar](references/remodelar.md) antes de escolher a execução. A referência pode ser UGC, VSL, animação ou conteúdo orgânico.
 
-1. **UGC, GC, apresentador ou vídeo próprio.** Leia [direção](references/direcao.md) e [produção](references/producao.md). Para anúncios consulte [perfil UGC do kit](references/ugc.md). Valide com scripts/ugc.py somente se estiver usando o perfil rápido. Não aplique suas restrições à VSL ou a outros ritmos. Preserve voz, expressão e intenção. Transcreva, faça mapa dos cortes, monte vídeo com apoios, legenda, mixagem e revisão. Escolha se a intervenção deve ser discreta ou gráfica.
-2. **VSL.** Leia [mapa VSL](references/vsl.md). Apenas para análise aprofundada da VSL de exemplo, consulte a copy integral comentada em `exemplos/analise/copy-vsl.html` se o arquivo existir. Se veio outra referência, estude a peça toda e construa o mapa dela. Entregue roteiro original ou edição por capítulos conforme pedido. Para execução use o modo 1, 3 ou ambos. Em trabalhos longos, valide primeiro a abertura e o primeiro uso do produto com uma prévia leve. Se não houver exigência de aprovação, continue o trabalho.
+1. **UGC, GC, apresentador ou vídeo próprio.** Leia [direção](references/direcao.md) e [produção](references/producao.md). Para anúncios consulte [perfil UGC do kit](references/ugc.md). Valide com scripts/ugc.py somente se estiver usando o perfil de anúncio com cortes rápidos. Esse perfil é independente do modo Fast. Não aplique suas restrições à VSL ou a outros ritmos. Preserve voz, expressão e intenção. Transcreva, faça mapa dos cortes, monte vídeo com apoios, legenda, mixagem e revisão. Escolha se a intervenção deve ser discreta ou gráfica.
+2. **VSL.** Leia [mapa VSL](references/vsl.md). Apenas para análise aprofundada da VSL de exemplo, consulte a copy integral comentada em `exemplos/analise/copy-vsl.html` se o arquivo existir. Se veio outra referência, estude a peça toda e construa o mapa dela. Entregue roteiro original ou edição por capítulos conforme pedido. Para execução combine as rotas de gravação e motion conforme necessário. Em trabalhos longos, valide primeiro a abertura e o primeiro uso do produto com uma prévia leve. Se não houver exigência de aprovação, continue o trabalho.
 3. **Motion do zero.** Leia [direção](references/direcao.md) e [produção](references/producao.md). Derive do produto uma metáfora visual original, produza as imagens e cenas, sincronize com voz e entregue o vídeo. A estética muda com o público e o mecanismo. Preserve o benefício e os dados da página, sem simplesmente animar uma captura dela.
 
 Para criar copy nova em qualquer modo, consulte a abertura e a tabela de duração do mapa VSL. Para orgânico, entregue uma resposta útil antes de pedir uma ação. Para roteiros independentes, entregue fala limpa e tabela de cenas. Para editar vídeo já pronto, evite impor a estrutura longa ao original.
@@ -78,6 +84,10 @@ Vídeo de referência é material de estudo. Não transplante rosto, voz, person
 Antes de enviar qualquer vídeo, avise que vai revisar o corte, mencionando as decisões visuais relevantes. Execute a [revisão de montagem e legendas](references/revisao.md), corrija falhas e confira o arquivo final. Se restar limitação visível ou audível, avise antes do link, com tempo e impacto. O aviso dispensa confirmação, salvo pedido de aprovação. Entregue vídeo, SRT quando houver fala, fonte editável e notas de limitações ou direitos. Se algum passo for impossível no ambiente, avance nos demais, explique a pendência e entregue arquivos portáteis. Não anuncie validação de performance sem dados.
 
 ## Exemplos de pedido
+
+- “Fast, só com esta gravação, sem trilha. Teste o gancho em 8 segundos.”
+- “Studio, faça uma VSL de 5 minutos para meu curso com demonstrações da tela.”
+- “Cinema, faça o storyboard visual desta embalagem e espere meu OK antes de renderizar.”
 
 - “Use $estudio-criativo com minha página e este texto. Faça um anúncio em espanhol mexicano de 25 s, no ritmo M3.”
 - “Edite meu UGC em H1, mantenha minha voz, use os prints do produto e corte as repetições.”

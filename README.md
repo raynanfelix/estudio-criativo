@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Turn footage, a script or a product brief into a video cut to the voice.</strong><br>
-  15 editing styles &nbsp;·&nbsp; 10 original sound effects &nbsp;·&nbsp; 11 Python tools
+  15 editing styles &nbsp;·&nbsp; 10 original sound effects &nbsp;·&nbsp; 13 Python tools
 </p>
 
 <p align="center">
@@ -41,13 +41,27 @@ Watch the phrase *personal brand* take the emphasis. When the speaker describes 
 
 [▶ Watch the full creator edit with audio · 58s](https://raynanfelix.github.io/estudio-criativo/#creator)
 
-### Fast, Studio and Cinema · 2.0 preview
+### Fast, Studio and Cinema · 2.0
 
 [![Three synchronized edits of the same eight-second narration](docs/demos/modes.gif)](https://raynanfelix.github.io/estudio-criativo/#compare)
 
 [▶ Compare with sound](https://raynanfelix.github.io/estudio-criativo/#compare) · [Fast](https://raynanfelix.github.io/estudio-criativo/#fast) · [Studio](https://raynanfelix.github.io/estudio-criativo/#studio) · [Cinema](https://raynanfelix.github.io/estudio-criativo/#cinema)
 
-Listen to the same eight seconds in three cuts. Fast uses graphic cues, Studio follows a bakery order and Cinema moves from a spinning coin to a 3D calculator. Open each cut to hear its own mix. These videos preview the upcoming modes. The installer still delivers the stable version.
+Listen to the same eight seconds in three cuts. Fast uses graphic cues, Studio follows a bakery order and Cinema moves from a spinning coin to a 3D calculator. Open each cut to hear its own mix. All three modes ship in [v2.0.0](https://github.com/raynanfelix/estudio-criativo/releases/tag/v2.0.0).
+
+| Mode | Best for | Editing priorities |
+| --- | --- | --- |
+| Fast | Testing a hook | Clean dialogue, graphic cues and readable timing |
+| Studio | A finished creator ad or product demo | Shot planning, relevant B-roll and sound design |
+| Cinema | A carefully directed sequence | Camera continuity, lighting, materials and optional 3D |
+
+### How the edit comes together
+
+The agent reviews the full recording and builds a dialogue cut first. It trims false starts, softens distracting breaths and keeps pauses that carry emotion. Captions and graphics follow the revised timing. When a speaker mentions an app, the editor can carry the voice over a screen recording and cut back on the reaction. Transitions earn their place by helping the viewer follow the action.
+
+Try **“Edit this Reel in Studio. Keep my voice, use the attached screen capture when I explain the app and return to my face for the conclusion.”**
+
+[Production modes](skills/estudio-criativo/references/modos.md) · [Dialogue editing](skills/estudio-criativo/references/fala.md) · [Review checklist](skills/estudio-criativo/references/revisao.md)
 
 ## Install
 
@@ -157,6 +171,8 @@ The last command expects a constant-frame-rate clip at least three seconds long.
 
 | File | Purpose |
 | --- | --- |
+| `scripts/storyboard.py` | Turn a JSON shot plan into an HTML storyboard. |
+| `scripts/inspecionar.py` | Check duration, resolution and audio, then flag potential issues for human review. |
 | `scripts/frames.py` | Export frame strips for close inspection. Allow disk space for long clips. |
 | `scripts/auditar.py` | Flag timing issues in a transcript or voice alignment. |
 | `scripts/montar.py` | Render a timeline with cuts, supporting media, captions and sound. See the [timeline format](skills/estudio-criativo/references/producao.md). |
