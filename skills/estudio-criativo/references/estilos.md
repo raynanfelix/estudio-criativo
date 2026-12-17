@@ -1,6 +1,6 @@
 # Catálogo de edição · 16 estilos
 
-Escolha pela função da cena. Leia a linha do índice e busque o cabeçalho do ID escolhido. Cada ficha funciona sem MP4. Use uma segunda apenas para resolver uma necessidade concreta. A linguagem não determina nicho, gênero, cores, duração ou canal. As marcações são aproximadas. As sugestões de som, texto e aplicação são propostas de direção e não alegações de desempenho.
+Escolha pela função da cena. Leia a linha do índice e busque o cabeçalho do ID escolhido. Cada ficha funciona sem MP4. Os estilos extras de guias escritos ficam em [estilos extras](estilos-extras.md), e a base comum de acabamento deles, em [clipagem medida](clipagem-medida.md). Use uma segunda apenas para resolver uma necessidade concreta. A linguagem não determina nicho, gênero, cores, duração ou canal. As marcações são aproximadas. As sugestões de som, texto e aplicação são propostas de direção e não alegações de desempenho.
 
 | ID | Linguagem | Melhor uso |
 |---|---|---|

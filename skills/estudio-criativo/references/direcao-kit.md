@@ -31,6 +31,15 @@ O primeiro gera mapa.json e gestos.wav mono 48 kHz com os sons internos. Vincule
 
 Revise cada prancha e depois os cortes em movimento. Confira acentos, texto cortado, contraste, flashes e congelamentos com inspecionar.py e revisão humana. Meça LUFS integrados e pico verdadeiro. Use -14 LUFS apenas como referência quando o destino pedir, nunca como regra universal. Ouça a voz no celular. Guarde a versão sem efeitos para comparar.
 
+## Imagens geradas: padrão, não prompt
+
+Quando a peça pedir uma imagem que não existe, decida primeiro a função: o que aquela frase precisa de mostrar e onde o leiaute quer o assunto (grande e baixo, pequeno no pedestal, parede vazia acima da cabeça para a palavra). O prompt nasce dessa decisão, não de um texto pronto de referência.
+
+- Fundo plano para recorte limpo; se o assunto tiver a cor do fundo, troque a cor do fundo. Gere duas saídas e escolha pela borda de recorte — cabelo e cabos são o ponto fraco.
+- Corrigir é reeditar com uma única mudança declarada ("mude só X, mantenha o resto idêntico"), não reescrever o prompt inteiro.
+- Luz sempre do mesmo lado em toda a série: as imagens parecem um conjunto. Paleta fechada (duas cores mais fundo), sem texto nem marca; still de pessoa com boca fechada, olhos abertos e mãos descansando — nunca peça gesto com dedos estendidos.
+- A cor alta da peça entra em formas, não em fotos. Imagem gerada nunca é prova real; registre o papel dela no roteiro de montagem.
+
 ## Flow como método de geração
 
 Flow é o método padrão de geração desta skill. Para gerar no navegador, siga [Flow](flow.md). Sem controle de navegador, prepare por take um prompt com formato, ação, duração, câmera, continuidade e nome esperado. Não envie mídias nem gaste créditos automaticamente. Crédito no fim não é motivo para reger takes: edite o material existente, registre a pendência e deixe a decisão de regenerar com a pessoa. Se houver clipes exportados pelo usuário, inspecione duração e áudio, remova falas duplicadas, use-os como apoio autorizado e registre procedência. Não trate vídeo gerado como prova nem prometa sincronismo de boca com WAV externo.
