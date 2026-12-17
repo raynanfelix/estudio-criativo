@@ -31,6 +31,14 @@
 
 The first two edits use the same eight-second narration. One follows a baker's order. The other turns each spoken step into a printed line. The third is a separate study of time and money. These silent excerpts are compressed for GitHub and stay outside the skill ZIP.
 
+### Creator edit · Before and after
+
+<p align="center">
+  <img src="docs/demos/creator.gif" width="540" alt="Original talking-head footage alongside an edited Reel with animated emphasis, a profile label and illustrated inbox messages">
+</p>
+
+Watch the phrase *personal brand* take the emphasis. When the speaker describes incoming inquiries, the edit cuts to an illustrated inbox. The messages are illustrative, not screenshots. This silent excerpt is shared with permission.
+
 ## Install
 
 Run this in your project folder with [Node.js and npm](https://nodejs.org/) and Git installed.
