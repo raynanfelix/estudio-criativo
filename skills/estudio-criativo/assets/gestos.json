@@ -1,0 +1,5 @@
+{"duracao":5,"tamanho":[1080,1920],"segura":[72,285,940,1635],"caixas":[{"nome":"título","xyxy":[90,320,919,480]}],"eventos":[
+{"t":0.42,"gesto":"pouso","motivo":"objeto encosta na bancada"},
+{"t":1.65,"gesto":"deslize","motivo":"entrada da balança","ganho_db":-8},
+{"t":3.54,"gesto":"marco","motivo":"peso final estabiliza"},
+{"t":4.5,"gesto":"clique","motivo":"abertura da aula","ganho_db":-6}]}

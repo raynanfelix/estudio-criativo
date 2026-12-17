@@ -8,6 +8,16 @@ No mapa de batidas, vincule cada frase a intervalo, palavra ou gesto de disparo,
 - Quando permitido, produza imagens complementares se faltar contexto. Diferencie ilustração de embalagem e prova reais. Com “só o original”, use a gravação, sua voz, reenquadramentos, máscaras, detalhes, tipografia e gráficos editoriais. Não acrescente outras imagens, música ou efeitos de áudio sem pedido.
 - Demonstração: segure até a conclusão da ação. Proteja rosto, mãos e texto relevante. Recorte com resolução suficiente. Ao corrigir um rótulo espelhado, verifique se a lateralidade continua coerente. Não embeleze textura da pele para sugerir resultado.
 
+## Cobertura editorial obrigatória
+
+Cada argumento concreto ganha uma imagem que só existe por causa dele. No mapa de batidas, marque frase por frase: o que a voz diz, o que a tela mostra e o que o som marca. Apresentador entrega a frase e sai de quadro na citação. Objeto citado vira cutaway do objeto, ação citada vira plano da ação em tela cheia, conta citada se monta na tela número a número. O retorno à câmera acontece na reação, na conclusão ou no próximo argumento abstrato.
+
+- Cartão estático com texto sobre fundo liso não cobre argumento. É último recurso quando nenhuma imagem autorizada existe, e nunca usa tema, cores ou fontes da página de vendas.
+- Legendas acompanham a fala no ataque da palavra, em tipografia editorial sem caixa fechada. Número-chave recebe um destaque e sai após a leitura.
+- Demonstração e objeto de prova ocupam a tela inteira. Segure até a conclusão da ação.
+- Som marca o evento visual da cobertura, não cada palavra.
+- Na revisão, tela que repete a palavra sem acrescentar informação é cobertura fraca: refaça.
+
 ## Estudar referências
 
 No acervo privado, cruze o original e a transcrição com exemplos/analise/<arquivo>.takes.json quando disponível. Cada linha traz início, fim e fala aproximada. São janelas por diferenças visuais e amostras periódicas, incluindo falsos cortes. Confira o original nos limites. Marque passagem de apresentador para apoio, motivo do retorno, foco, efeitos e tempo de leitura. Compare o mapa com o corte proposto. Na edição compartilhada use as fichas de estilos ou os arquivos fornecidos.

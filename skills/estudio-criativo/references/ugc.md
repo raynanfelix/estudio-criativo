@@ -1,6 +1,6 @@
 # Perfil UGC de resposta direta
 
-Use por padrão para anúncios com vídeo-base. Se houver instrução diferente do usuário, respeite-a. Conteúdo de conversa e VSL longa podem ter outra cadência. O kit Remotion externo é opcional e não acompanha esta distribuição. Sem ele, use o caminho portátil do item 6 e aplique o planejamento dos itens 2 a 5. O montador FFmpeg sozinho não implementa o acabamento do kit.
+Use por padrão para anúncios com vídeo-base. Se houver instrução diferente do usuário, respeite-a. Conteúdo de conversa e VSL longa podem ter outra cadência. A base é o kit criativo-video fornecido, com um caminho portátil separado. O montador FFmpeg sozinho não implementa o acabamento do kit.
 
 1. Em uma cópia de trabalho do estúdio existente, confira remotion/src/kit, public, ferramentas e dependências. Se existir remotion-best-practices, leia as orientações para novas composições. Não rode scripts de terceiros sem revisão. Se o kit estiver disponível, crie uma pasta própria baseada em src/insulina, com dados.ts, motions.tsx, composição e palavras.json. Registre em Root.tsx da cópia. Não edite o modelo original. Defina em public/<projeto> avatar.mp4, takes, stickers e sfx.wav. 
 2. Faça contato visual e transcrição por palavra. Remapeie depois dos cortes e exporte no formato de Palavra {palavra,inicio,fim}. Em dados.ts corrija nomes e números em GRAFIA. Defina TEMA e ENQUADRES com posições de rosto observadas. Não remova marcas de propriedade. 

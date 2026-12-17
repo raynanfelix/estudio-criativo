@@ -1,4 +1,4 @@
 interface:
   display_name: "Estúdio Criativo"
-  short_description: "Pesquisa, roteiros, VSL, UGC e motion em três modos"
-  default_prompt: "Use $estudio-criativo para sugerir um modo de produção e um estilo para meu vídeo."
+  short_description: "UGC com Flow, edição, motion e roteiros de VSL"
+  default_prompt: "Use $estudio-criativo para analisar a referência, planejar o B-roll e editar meu vídeo."

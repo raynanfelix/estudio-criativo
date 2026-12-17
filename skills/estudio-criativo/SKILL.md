@@ -1,17 +1,21 @@
 ---
 name: estudio-criativo
-description: Pesquise mercado e público, crie roteiros de VSL e anúncios, adapte copy entre nichos, crie ou edite Reels, anúncios UGC/GC, motion design e VSL nos modos Fast, Studio e Cinema. Planeje storyboards, direção de câmera, áudio e revisão de vídeo. Use para remodelar um vídeo de referência em uma peça original sobre o mesmo tema ou outro, montar um roteiro a partir de uma oferta ou editar gravações com legendas e áudio sincronizados.
+description: Crie e edite UGC, anúncios, Reels, motion e VSL. Use para escrever roteiros, adaptar referências, dirigir avatares no Google Flow pelo navegador ou montar takes existentes com B-roll, legendas e som.
 ---
 
-# Estúdio Criativo · 2.1
+# Estúdio Criativo · 3.0
 
 Entregue o resultado pedido. Para vídeo, produza o arquivo reproduzível, não pare no roteiro. Para estudo, roteiro ou mapa, não consuma voz nem renderize à toa. Trabalhe no idioma do público. Se pedirem orientação, apresente os exemplos do final.
 
 ## Entrada obrigatória
 
+Para edição com referência, GC, vídeos falados e VSL, aplique [direção por referência e B-roll](references/edicao-referencia.md). Separe o estilo do vídeo da identidade da página de venda. Paleta, fontes e cartões do site não pintam o vídeo: visual com o tema da página fica genérico e com cara de IA. O estilo vem do [catálogo](references/estilos.md) e do briefing. Se a pessoa pediu apenas reeditar, use os takes disponíveis sem consumir créditos. Se houver nova gravação baseada em referência, preserve o papel, o figurino e o ambiente, mudando apenas o solicitado e a identidade do personagem. Advogado de terno continua homem de terno em escritório; doutora em consultório continua doutora em consultório. Só o rosto muda.
+
+Para remodelar vídeo, criar avatar falante ou variar apresentador e hook em lote, consulte [direção de avatar](references/avatar.md). Ofereça a rota sem impor troca de personagem. Se o pedido for apenas preparação offline, não consulte serviços remotos nem gere mídia.
+
 Para roteiro, copy e adaptação de oferta, comece pela [pesquisa e escrita](references/roteiro.md). Se o pedido terminar no roteiro, ignore os passos de renderização.
 
-Quando houver produção de voz, descubra os MCPs disponíveis e verifique a conexão da ElevenLabs antes de decidir a rota. Para um plano sem mídia use segundos estimados e respeite o escopo solicitado. Não invoque geração quando dispensada. Para novos vídeos e sequências gráficas de qualquer modo leia [encenação e montagem](references/cenas.md) e [movimento e som](references/3d.md). Na produção de vídeo entregue o roteiro de montagem com batidas, procedência dos recursos e quadros quando houver taxa de frames definida. Não aceite como master uma sequência de cartões ou zooms automáticos.
+Para edição de vídeo, aplique [direção por projeto, GSAP e som por gesto](references/direcao-kit.md). Preserve a voz disponível. Sem pedido explícito, não use ElevenLabs, modelos locais de avatar ou serviços pagos. Para Google Flow use [geração assistida pelo navegador](references/flow.md). Flow é o método padrão de geração. Crédito é recurso escasso: não regere take existente sem pedido, edite o material disponível e registre a pendência. Antes da geração, confirme que a referência, personagem, texto e destino correspondem ao pedido mais recente. Um novo vídeo de referência substitui escolhas anteriores conflitantes. Para um plano sem mídia use segundos estimados e respeite o escopo solicitado. Não invoque geração quando dispensada. Para novos vídeos e sequências gráficas de qualquer modo leia [encenação e montagem](references/cenas.md) e [movimento e som](references/3d.md). Na produção de vídeo entregue o roteiro de montagem com batidas, procedência dos recursos e quadros quando houver taxa de frames definida. Não aceite como master uma sequência de cartões ou zooms automáticos.
 
 ## Produção
 
@@ -59,7 +63,7 @@ No [catálogo](references/estilos.md), busque o cabeçalho do ID escolhido. Trad
 
 Identifique o público, sua familiaridade com o assunto e o contexto de uso a partir da fala, oferta e canal. Registre como isso muda ritmo, tamanho de letra e tom. Se o público for incerto e mudar a decisão, pergunte. Não deduza gostos pela aparência de quem apresenta.
 
-Para UGC, GC, Instagram, VSL e motion em todos os modos, faça o primeiro corte antes dos gráficos e aplique [montagem por fala e efeitos](references/fala.md) ao planejar e revisar. Para os estilos conhecidos, use a ficha do [catálogo](references/estilos.md) sem reabrir vídeos. Recorra ao original apenas para análise solicitada, referência nova ou dúvida específica de execução. Não alegue ter visto arquivos ausentes.
+Para UGC, GC, Instagram, VSL e motion em todos os modos, faça o primeiro corte antes dos gráficos e aplique [montagem por fala e efeitos](references/fala.md) ao planejar e revisar. Cobertura editorial obrigatória: argumento concreto sem imagem é falha de entrega, e cartão estático do tema da página não cobre argumento. Para os estilos conhecidos, use a ficha do [catálogo](references/estilos.md) sem reabrir vídeos. Recorra ao original apenas para análise solicitada, referência nova ou dúvida específica de execução. Não alegue ter visto arquivos ausentes.
 
 Para motion, UGC/GC, VSL e orgânico, desenhe a sequência antes de animar. Cada virada de ideia deve trazer uma mudança visível de ação, contexto ou ponto de vista. Trocar o texto, aproximar a câmera ou recolorir o mesmo objeto não basta. Mantenha planos longos quando a prova, a fala ou o pedido exigir. O acabamento independe da técnica. Escolha direção comercial, editorial, lúdica, documental ou outra adequada e justifique a escolha em uma frase no roteiro. 3D é opcional, salvo pedido explícito.
 

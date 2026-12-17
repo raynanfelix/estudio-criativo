@@ -2,7 +2,7 @@
 
 Execute na raiz da skill ou substitua os caminhos por absolutos. Guarde originais e versões em pastas privadas separadas de renders. Não inclua tokens nos caminhos, comandos, logs, ZIPs ou edições. Scripts usam Python 3.11+ e aceitam espaços e acentos. Verifique dependências antes de instalar. Prefira um ambiente isolado e reaproveite as ferramentas presentes.
 
-- Transcrição local: faster-whisper, av, numpy. Cache do modelo small é reutilizável. Use --cache para definir onde guardar os modelos.
+- Transcrição local: faster-whisper, av, numpy. Cache do modelo small é reutilizável. Na máquina original há um kit em ~/Downloads/estudio-criativos-kit. Se compatível use seus pacotes Python e --cache apontando para modelos. Não copie a venv para outra máquina. Um Python compatível com o diretório de pacotes do kit também funciona.
 - Imagem, motion e montagem: Pillow e FFmpeg recente com libass, libx264 e AAC. Se não houver binário no PATH use imageio-ffmpeg. O montador usa a leitura de filtro por arquivo do FFmpeg moderno (-/filter_complex). Testado com FFmpeg 9. Renderize os capítulos separadamente para não redecodificar material grande.
 - Se o ambiente ChatGPT não permitir execução, ofereça um projeto local com comandos e arquivos ou use o recurso de vídeo disponível. Instalar uma skill no Codex não habilita automaticamente ferramentas no ChatGPT ou em outros agentes.
 

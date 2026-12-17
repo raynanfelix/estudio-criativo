@@ -1,0 +1,11 @@
+{
+ "body":"Pese a massa pronta. Com 810 gramas e 15 por doce, dá para fazer 54 doces.",
+ "cta":"Abra a aula e faça a conta comigo.",
+ "variantes":[
+ {"avatar":"Confeiteira adulta, cabelo curto, avental azul","voz":"PT-BR A","hook":"Por que a décima caixa ficou vazia?"},
+ {"avatar":"Padeiro maduro, careca, camisa branca","voz":"PT-BR B","hook":"Você pesa a massa antes ou depois de esfriar?"},
+ {"avatar":"Mulher adulta de óculos, cozinha doméstica","voz":"PT-BR C","hook":"Antes de aceitar dez caixas, confere uma coisa."},
+ {"avatar":"Homem jovem adulto de cachos e avental verde","voz":"PT-BR D","hook":"Quantos doces cabem nessa panela?"},
+ {"avatar":"Mulher madura com cabelos grisalhos presos","voz":"PT-BR E","hook":"Seis docinhos por caixa. Quantas você consegue montar?"}
+ ]
+}

@@ -1,4 +1,4 @@
-# Catálogo de edição · 15 estilos
+# Catálogo de edição · 16 estilos
 
 Escolha pela função da cena. Leia a linha do índice e busque o cabeçalho do ID escolhido. Cada ficha funciona sem MP4. Use uma segunda apenas para resolver uma necessidade concreta. A linguagem não determina nicho, gênero, cores, duração ou canal. As marcações são aproximadas. As sugestões de som, texto e aplicação são propostas de direção e não alegações de desempenho.
 
@@ -19,6 +19,7 @@ Escolha pela função da cena. Leia a linha do índice e busque o cabeçalho do 
 | [I4](#i4) | Conversa direta | Opinião ou explicação íntima |
 | [I5](#i5) | História de identificação | Mudança emocional ao longo de um relato |
 | [V1](#v1) | VSL em capítulos | Apresentar mecanismo, prova e oferta |
+| [E1](#e1) | Editorial de argumento | Apresentador que prova cada frase na tela |
 
 ## Como ler as fichas
 
@@ -333,3 +334,23 @@ O acervo foi decodificado quadro a quadro por arquivo, com inspeção visual por
 - **Outra aplicação** — Para um curso breve, troque o relato longo pela demonstração de um erro recorrente e sua correção.
 
 [Mapa de copy e capítulos](vsl.md)
+
+## E1
+
+`combinação H1 + I1` · validada no CNPJ Técnico V3 · 720 × 1280 · 00:35
+
+**Editorial de argumento** · Explicação com apresentador que prova cada frase na tela
+
+### Quatro dimensões de E1
+
+- **Estética** — Fundo creme de papel, serifada editorial com itálico, vermelho como único acento para números, palavras-chave e marca. Nenhum cartão do tema do site, nenhuma caixa de legenda.
+- **Movimento** — A fala comanda. Cada objeto, conta ou ação citada vira imagem que entra no ataque da palavra e sai após a leitura. Números e contas se compõem na tela passo a passo.
+- **Câmera** — Apresentador frontal em plano médio no cenário próprio. No cutaway a atenção aproxima o detalhe: mão assinando, profissional em trabalho, demonstração em tela cheia.
+- **Ritmo** — Voz contínua como trilha única. Cortes diretos nos ataques de fala, sem transições entre argumentos. Retorno à câmera fecha cada bloco. Som apenas no evento visual.
+
+**Decisão para uma nova peça** — Liste os argumentos da fala e dê a cada um uma imagem que justifique sua existência. Frase que não produz imagem fica no apresentador. Nunca vista o vídeo com as cores da página de vendas.
+
+- **Composição e montagem** — Siga a [cobertura editorial obrigatória](fala.md). Alterne apresentador, cutaway e retorno sem repetir o mesmo tipo de imagem em argumentos vizinhos.
+- **Tipografia** — Serifada editorial para títulos e palavras citadas, itálico na fala reproduzida, um acento de cor como fio condutor. Entre com a palavra, saia depois do tempo de leitura.
+- **Som e revisão** — Um evento sonoro por cobertura, ganho baixo sob a voz. Confira no celular a leitura dos números e a legibilidade das legendas sem caixa.
+- **Outra aplicação** — Serviço local: cada etapa citada do processo vira registro do trabalho real; sem registro autorizado, ilustração identificada.
