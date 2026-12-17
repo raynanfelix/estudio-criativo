@@ -1,17 +1,19 @@
 ---
 name: estudio-criativo
-description: Crie ou edite Reels, anúncios UGC/GC, motion design e VSL nos modos Fast, Studio e Cinema. Planeje storyboards, direção de câmera, áudio e revisão de vídeo. Use para remodelar um vídeo de referência em uma peça original sobre o mesmo tema ou outro, montar um roteiro a partir de uma oferta ou editar gravações com legendas e áudio sincronizados.
+description: Pesquise mercado e público, crie roteiros de VSL e anúncios, adapte copy entre nichos, crie ou edite Reels, anúncios UGC/GC, motion design e VSL nos modos Fast, Studio e Cinema. Planeje storyboards, direção de câmera, áudio e revisão de vídeo. Use para remodelar um vídeo de referência em uma peça original sobre o mesmo tema ou outro, montar um roteiro a partir de uma oferta ou editar gravações com legendas e áudio sincronizados.
 ---
 
-# Estúdio Criativo · 2.0
+# Estúdio Criativo · 2.1
 
 Entregue o resultado pedido. Para vídeo, produza o arquivo reproduzível, não pare no roteiro. Para estudo, roteiro ou mapa, não consuma voz nem renderize à toa. Trabalhe no idioma do público. Se pedirem orientação, apresente os exemplos do final.
 
 ## Entrada obrigatória
 
+Para roteiro, copy e adaptação de oferta, comece pela [pesquisa e escrita](references/roteiro.md). Se o pedido terminar no roteiro, ignore os passos de renderização.
+
 Quando houver produção de voz, descubra os MCPs disponíveis e verifique a conexão da ElevenLabs antes de decidir a rota. Para um plano sem mídia use segundos estimados e respeite o escopo solicitado. Não invoque geração quando dispensada. Para novos vídeos e sequências gráficas de qualquer modo leia [encenação e montagem](references/cenas.md) e [movimento e som](references/3d.md). Na produção de vídeo entregue o roteiro de montagem com batidas, procedência dos recursos e quadros quando houver taxa de frames definida. Não aceite como master uma sequência de cartões ou zooms automáticos.
 
-## Produção 2.0
+## Produção
 
 Para criar ou reeditar vídeo, leia [modos e pré-produção](references/modos.md). Modo controla esforço e acabamento. Estilo define linguagem. Formato define entrega. Por exemplo, uma VSL pode ser Fast e um UGC pode ser Cinema. Respeite uma solicitação de apenas roteiro, plano, análise ou prévia.
 
@@ -71,7 +73,7 @@ Produza os recursos complementares permitidos pelo briefing. Gere imagens origin
 2. **VSL.** Leia [mapa VSL](references/vsl.md). Apenas para análise aprofundada da VSL de exemplo, consulte a copy integral comentada em `exemplos/analise/copy-vsl.html` se o arquivo existir. Se veio outra referência, estude a peça toda e construa o mapa dela. Entregue roteiro original ou edição por capítulos conforme pedido. Para execução combine as rotas de gravação e motion conforme necessário. Em trabalhos longos, valide primeiro a abertura e o primeiro uso do produto com uma prévia leve. Se não houver exigência de aprovação, continue o trabalho.
 3. **Motion do zero.** Leia [direção](references/direcao.md) e [produção](references/producao.md). Derive do produto uma metáfora visual original, produza as imagens e cenas, sincronize com voz e entregue o vídeo. A estética muda com o público e o mecanismo. Preserve o benefício e os dados da página, sem simplesmente animar uma captura dela.
 
-Para criar copy nova em qualquer modo, consulte a abertura e a tabela de duração do mapa VSL. Para orgânico, entregue uma resposta útil antes de pedir uma ação. Para roteiros independentes, entregue fala limpa e tabela de cenas. Para editar vídeo já pronto, evite impor a estrutura longa ao original.
+Para toda criação ou adaptação de copy e roteiro, inclusive sem vídeo, siga [pesquisa, roteiro e transferência entre nichos](references/roteiro.md) antes de escrever. Para VSL use o mapa completo de intenção e edição. Para formatos curtos, use a abertura e a tabela de duração. Para orgânico, entregue uma resposta útil antes de pedir uma ação. Para roteiros independentes, entregue fala limpa e tabela de cenas. Para editar vídeo já pronto, evite impor a estrutura longa ao original.
 
 ## Biblioteca e limites
 
