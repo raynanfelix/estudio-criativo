@@ -39,6 +39,16 @@ The first two edits use the same eight-second narration. One follows a baker's o
 
 Watch the phrase *personal brand* take the emphasis. When the speaker describes incoming inquiries, the edit cuts to an illustrated inbox. The messages are illustrative, not screenshots. This silent excerpt is shared with permission.
 
+[▶ Watch the full creator edit with audio · 58s](https://raynanfelix.github.io/estudio-criativo/#creator)
+
+### Fast, Studio and Cinema · 2.0 preview
+
+[![Three synchronized edits of the same eight-second narration](docs/demos/modes.gif)](https://raynanfelix.github.io/estudio-criativo/#compare)
+
+[▶ Compare with sound](https://raynanfelix.github.io/estudio-criativo/#compare) · [Fast](https://raynanfelix.github.io/estudio-criativo/#fast) · [Studio](https://raynanfelix.github.io/estudio-criativo/#studio) · [Cinema](https://raynanfelix.github.io/estudio-criativo/#cinema)
+
+Listen to the same eight seconds in three cuts. Fast uses graphic cues, Studio follows a bakery order and Cinema moves from a spinning coin to a 3D calculator. Open each cut to hear its own mix. These videos preview the upcoming modes. The installer still delivers the stable version.
+
 ## Install
 
 Run this in your project folder with [Node.js and npm](https://nodejs.org/) and Git installed.
