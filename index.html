@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Screening room · Estúdio Criativo</title>
+<style>*{box-sizing:border-box}body{background:#0b1013;color:#fff;font:16px system-ui;margin:auto;padding:4vh 4vw;max-width:1040px}a{color:#bef69d;text-decoration:none}header,nav{display:flex;gap:12px;flex-wrap:wrap}header{justify-content:space-between;font-weight:700}h1{letter-spacing:-.05em;font-size:clamp(26px,4vw,45px);margin-bottom:6px}p{color:#b9c6ca;margin-top:0}nav a{padding:8px 14px;background:#1c262a;color:white;border-radius:24px;font-size:14px}a[aria-current=true]{background:#bef69d;color:#102017}video{width:100%;height:min(65vh,650px);display:block;background:#050709;margin:18px auto;border-radius:14px}a:hover{text-decoration:underline}</style>
+<header>ESTÚDIO CRIATIVO <a href="https://github.com/raynanfelix/estudio-criativo">Get the skill ↗</a></header>
+<h1></h1><p></p><nav></nav><video controls playsinline preload="metadata"></video><a download id="save">Download MP4 ↓</a>
+<script>
+const items=[['compare','Compare','Comparacao','One voice. Three cuts.','CNPJ Técnico · 8s · Same narration across all three modes.'],['fast','Fast','Fast','Fast · Graphic edit','Type, check marks and a direct product reveal.'],['studio','Studio','Studio','Studio · A bakery order','A customer order turns into a worked example.'],['cinema','Cinema','Cinema','Cinema · Follow the money','A spinning coin, a guide and a close-up of the calculation.'],['creator','Full UGC','Creator','Creator edit · Full Reel','58s · English · Talking head, kinetic captions and illustrated cutaways.']]
+const q=s=>document.querySelector(s),v=q('video')
+for(const [id,label] of items)q('nav').insertAdjacentHTML('beforeend','<a href="#'+id+'">'+label+'</a>')
+function show(){let [id,,file,title,desc]=items.find(x=>x[0]===location.hash.slice(1))||items[0];q('h1').textContent=title;q('p').textContent=desc;v.poster=file+'.jpg';v.src=q('#save').href=file+'.mp4';document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+id))}
+onhashchange=show;show()
+</script></html>
