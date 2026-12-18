@@ -1,4 +1,8 @@
-"""Render 2D de camadas originais sobre narração. Coordenadas em pixels, tempo em segundos."""
+"""Render 2D de camadas originais sobre narração. Coordenadas em pixels, tempo em segundos.
+
+Modo plano: se o JSON tiver a chave "blocos" (plano declarativo timeline_plan.json,
+esquema em references/visual-grammar.md), a renderização delega para primitives.render_plano.
+"""
 from pathlib import Path
 import argparse,subprocess,math,shutil,json
 from PIL import Image,ImageFont,ImageDraw
@@ -26,6 +30,11 @@ def main():
  p.add_argument('cena',type=Path);p.add_argument('saida',type=Path);p.add_argument('--rascunho',action='store_true')
  args=p.parse_args();folder=args.cena.resolve().parent
  j=json.loads(args.cena.read_text(encoding='utf-8-sig'))
+ if 'blocos' in j:
+  from primitives import render_plano
+  j['_raiz']=str(folder)
+  render_plano(j,args.saida,args.rascunho)
+  return
  if args.saida.exists():raise SystemExit('Destino existente')
  ratio=.5 if args.rascunho else 1
  fps=15 if args.rascunho else j.get('fps',30)

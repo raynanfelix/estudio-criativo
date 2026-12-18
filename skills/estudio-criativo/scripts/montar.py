@@ -33,6 +33,12 @@ def main():
  p.add_argument('timeline',type=Path);p.add_argument('output',type=Path);p.add_argument('--rascunho',action='store_true')
  a=p.parse_args();root=a.timeline.resolve().parent
  j=json.loads(a.timeline.read_text(encoding='utf-8-sig'))
+ if 'blocos' in j:
+  from primitives import render_plano
+  j['_raiz']=str(root)
+  print('Plano declarativo detectado: renderizando por primitives (motion-graphics).')
+  render_plano(j,output,a.rascunho)
+  return
  output=a.output.resolve();output.parent.mkdir(parents=True,exist_ok=True)
  if output.exists():raise SystemExit('Destino já existe')
  w,h=j.get('tamanho',[1080,1920]);fps=j.get('fps',30)

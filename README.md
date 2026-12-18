@@ -2,11 +2,11 @@
 
 ![Estúdio Criativo](docs/cover.svg)
 
-# Estúdio Criativo 2.1
+# Estúdio Criativo 3.1
 
 Write a script from an offer, adapt a video sales letter (VSL) to a new audience or edit footage to the voice. Choose the deliverable, from a clean narration script to a finished video.
 
-**15 styles · 3 production modes · 13 Python tools · 10 sound effects**
+**16 styles · 3 production modes · 17 Python tools · 10 sound effects**
 
 [▶ Watch all five videos](https://raynanfelix.github.io/estudio-criativo/) · [Download ZIP](https://github.com/raynanfelix/estudio-criativo/releases/latest/download/estudio-criativo.zip) · [Release notes](https://github.com/raynanfelix/estudio-criativo/releases/latest)
 
@@ -77,7 +77,14 @@ Compare the same eight-second voiceover. Fast highlights key words, Studio follo
 
 > Create a 20-second vertical ad from this page and narration. Study the reference rhythm, then build original scenes using authorized product screenshots and illustrations.
 
-### [15 styles](skills/estudio-criativo/references/estilos.md)
+### Motion graphics from a declarative plan (new in 3.1)
+
+Every edit ships with motion-design finish. Shot planning follows the [visual grammar](skills/estudio-criativo/references/visual-grammar.md) in 1.5–2.5 s windows, choosing among 5 combinable archetypes. The plan becomes a declarative `timeline_plan.json` with layered backgrounds (grid, gobo, radial), kinetic text with outer glow, Figma-style selection boxes, animated counters, floating cards, cursor callouts, CRT/halftone/duotone/grain filters and whip, flash, black-beat and light-leak transitions, with sound effects landing on the entry frame. Rendering runs through `scripts/primitives.py`; delivery requires a contact sheet and visual audit before the final MP4. Shipping captions alone is forbidden.
+
+> Break this voiceover into 2-second windows, pick archetypes from the speech, generate the declarative plan and render with a contact sheet for me to audit before the final MP4.
+
+
+### [16 styles](skills/estudio-criativo/references/estilos.md)
 
 | ID | Direction |
 | --- | --- |
@@ -87,6 +94,7 @@ Compare the same eight-second voiceover. Fast highlights key words, Studio follo
 | H1 | Presenter and continuous line |
 | I1–I5 | News, interrupted routine, conversation, direct address, personal story |
 | V1 | VSL by chapter |
+| E1 | Editorial argument — presenter who proves every line on screen |
 
 ## Local production
 
@@ -129,6 +137,7 @@ Use a constant frame rate clip of at least three seconds for the last example. C
 | storyboard.py · inspecionar.py | HTML storyboard and technical review |
 | frames.py · auditar.py | Frame strips and timing checks |
 | montar.py · motion.py | [Timeline](skills/estudio-criativo/references/producao.md) · [Animatic](skills/estudio-criativo/assets/cena.json) |
+| primitives.py | Motion-graphics engine: declarative plan, visual primitives and transitions |
 | ugc.py · salvar_estilo.py | Fast ad pacing only · Save private styles outside the repository |
 | voz.py | ElevenLabs · `ELEVENLABS_API_KEY` |
 

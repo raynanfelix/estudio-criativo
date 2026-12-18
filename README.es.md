@@ -2,11 +2,11 @@
 
 ![Estúdio Criativo](docs/cover.svg)
 
-# Estúdio Criativo 2.1
+# Estúdio Criativo 3.1
 
 Convierte una oferta en un guion, adapta una carta de ventas en vídeo (VSL) a otro público o edita una grabación al ritmo de la voz. Elige la entrega, desde el texto para grabar hasta el vídeo final.
 
-**15 estilos · 3 modos de producción · 13 herramientas de Python · 10 efectos de sonido**
+**16 estilos · 3 modos de producción · 17 herramientas de Python · 10 efectos de sonido**
 
 [▶ Ver los cinco vídeos](https://raynanfelix.github.io/estudio-criativo/) · [Descargar ZIP](https://github.com/raynanfelix/estudio-criativo/releases/latest/download/estudio-criativo.zip) · [Notas de la versión](https://github.com/raynanfelix/estudio-criativo/releases/latest)
 
@@ -77,7 +77,14 @@ Compara la misma voz en ocho segundos. Fast destaca palabras, Studio sigue un pe
 
 > Crea un anuncio vertical de 20 segundos con esta página y narración. Estudia el ritmo de la referencia y crea escenas originales con capturas autorizadas del producto e ilustraciones.
 
-### [15 estilos](skills/estudio-criativo/references/estilos.md)
+### Motion graphics por plan declarativo (nuevo en 3.1)
+
+Toda edición sale con acabado de motion design. La descomposición sigue la [gramática visual](skills/estudio-criativo/references/visual-grammar.md) en ventanas de 1,5–2,5 s, eligiendo entre 5 arquetipos combinables. El plan se vuelve un `timeline_plan.json` declarativo con fondos en capas (grid, gobo, radial), texto cinético con outer glow, cajas de selección estilo Figma, contadores animados, tarjetas flotantes, callouts con cursor, filtros CRT/halftone/duotone/grain y transiciones de whip, flash, negro y light leak, con efectos de sonido clavados en el frame de entrada. El render es `scripts/primitives.py`; la entrega exige prancha y auditoría visual antes del MP4 final. Prohibido entregar solo subtítulos incrustados.
+
+> Descompón esta locución en ventanas de 2 segundos, elige los arquetipos por la voz, genera el plan declarativo y renderiza con prancha para que yo audite antes del MP4.
+
+
+### [16 estilos](skills/estudio-criativo/references/estilos.md)
 
 | ID | Dirección |
 | --- | --- |
@@ -87,6 +94,7 @@ Compara la misma voz en ocho segundos. Fast destaca palabras, Studio sigue un pe
 | H1 | Presentador y línea continua |
 | I1–I5 | Noticia, rutina interrumpida, conversación, discurso directo, historia personal |
 | V1 | VSL por capítulos |
+| E1 | Editorial de argumento — presentador que prueba cada frase en pantalla |
 
 ## Producción local
 
@@ -129,6 +137,7 @@ En el último ejemplo usa un vídeo de al menos tres segundos con frecuencia de 
 | storyboard.py · inspecionar.py | Guion gráfico HTML y revisión técnica |
 | frames.py · auditar.py | Tiras de fotogramas y control de tiempos |
 | montar.py · motion.py | [Timeline](skills/estudio-criativo/references/producao.md) · [Animatic](skills/estudio-criativo/assets/cena.json) |
+| primitives.py | Motor de motion graphics: plan declarativo, primitivas visuales y transiciones |
 | ugc.py · salvar_estilo.py | Ritmo solo para anuncios rápidos · Guarda estilos privados fuera del repositorio |
 | voz.py | ElevenLabs · `ELEVENLABS_API_KEY` |
 

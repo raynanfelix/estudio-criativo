@@ -1,6 +1,6 @@
-# Clipagem medida · base comum das fichas X
+# Clipagem medida · padrão de acabamento
 
-Leia antes de aplicar qualquer ficha X de [estilos extras](estilos-extras.md). É a base que os guias escritos seguem e o padrão de acabamento que toda peça nova herda. O briefing prevalece; estes são os pisos mínimos, não o teto.
+Leia antes de editar qualquer peça nova. É o padrão de acabamento que toda peça herda, ficha por ficha. O briefing prevalece; estes são os pisos mínimos, não o teto.
 
 ## A voz é o relógio
 
